@@ -23,6 +23,15 @@
       "status": "Accepted",
       "runtime": "0 ms",
       "memory": "10.9 MB"
+    },
+    {
+      "name": "MorrisTraversal",
+      "file": "morristraversal.cpp",
+      "notes": "",
+      "language": "cpp",
+      "status": "Accepted",
+      "runtime": "0 ms",
+      "memory": "10.6 MB"
     }
   ]
 }

@@ -86,3 +86,16 @@ Memory: 11 MB
 
 Notes:
 Not recorded.
+
+### 3. Morris (Preorder)
+
+File:
+`morris-preorder.cpp`
+
+Language: cpp
+Status: Accepted
+Runtime: 0 ms
+Memory: 10.8 MB
+
+Notes:
+Not recorded.

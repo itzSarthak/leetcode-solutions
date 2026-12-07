@@ -56,3 +56,16 @@ Memory: 17.5 MB
 
 Notes:
 Not recorded.
+
+### 2. UsingStack
+
+File:
+`usingstack.cpp`
+
+Language: cpp
+Status: Accepted
+Runtime: 0 ms
+Memory: 17.6 MB
+
+Notes:
+Not recorded.

@@ -14,6 +14,15 @@
       "status": "Accepted",
       "runtime": "0 ms",
       "memory": "17.5 MB"
+    },
+    {
+      "name": "UsingStack",
+      "file": "usingstack.cpp",
+      "notes": "",
+      "language": "cpp",
+      "status": "Accepted",
+      "runtime": "0 ms",
+      "memory": "17.6 MB"
     }
   ]
 }

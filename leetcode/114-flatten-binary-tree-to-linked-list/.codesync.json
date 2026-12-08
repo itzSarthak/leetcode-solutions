@@ -23,6 +23,15 @@
       "status": "Accepted",
       "runtime": "0 ms",
       "memory": "17.6 MB"
+    },
+    {
+      "name": "Recursive",
+      "file": "recursive.cpp",
+      "notes": "",
+      "language": "cpp",
+      "status": "Accepted",
+      "runtime": "0 ms",
+      "memory": "17.4 MB"
     }
   ]
 }

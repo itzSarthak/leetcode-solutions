@@ -69,3 +69,16 @@ Memory: 17.6 MB
 
 Notes:
 Not recorded.
+
+### 3. Recursive
+
+File:
+`recursive.cpp`
+
+Language: cpp
+Status: Accepted
+Runtime: 0 ms
+Memory: 17.4 MB
+
+Notes:
+Not recorded.

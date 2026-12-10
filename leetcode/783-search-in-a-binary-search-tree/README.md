@@ -45,3 +45,16 @@ Memory: 35.5 MB
 
 Notes:
 Not recorded.
+
+### 2. Iterative
+
+File:
+`iterative.cpp`
+
+Language: cpp
+Status: Accepted
+Runtime: 0 ms
+Memory: 35.4 MB
+
+Notes:
+Not recorded.

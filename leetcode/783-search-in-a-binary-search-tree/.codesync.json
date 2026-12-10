@@ -14,6 +14,15 @@
       "status": "Accepted",
       "runtime": "0 ms",
       "memory": "35.5 MB"
+    },
+    {
+      "name": "Iterative",
+      "file": "iterative.cpp",
+      "notes": "",
+      "language": "cpp",
+      "status": "Accepted",
+      "runtime": "0 ms",
+      "memory": "35.4 MB"
     }
   ]
 }
